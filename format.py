@@ -1,3 +1,5 @@
+# muudab andmebaasi html koodi
+
 f = open("Andmebaas.csv", "r", encoding="ISO 8859-1")
 w = open("output.txt", "w", encoding="ISO 8859-1")
 
