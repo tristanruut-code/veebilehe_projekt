@@ -328,6 +328,7 @@ button:hover,
 
 .result-card {
   color: var(--text-color);
+  width: min(100%, 1000px);
 }
 
 .result-card h2 {
