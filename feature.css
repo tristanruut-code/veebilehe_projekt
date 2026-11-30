@@ -129,7 +129,6 @@ img {
   border-radius: var(--border-radius);
   display: grid;
   max-width: 300px;
-  align-items: centre;
 
 }
 
