@@ -109,15 +109,6 @@ function kuvaInimene(inimene, tulemused) {
     let nimi = document.createElement("h2");
     nimi.textContent = inimene["Nimi"];
     kaart.appendChild(nimi);
-
-    lisaRida(kaart, "Ametikoht", inimene["Ametikoht"]);
-    lisaRida(kaart, "Kraad", inimene["Kraad"]);
-    lisaRida(kaart, "Ruum", inimene["Ruum"]);
-    lisaRida(kaart, "Aadress", inimene["Aadress"]);
-    lisaRida(kaart, "Telefon", inimene["Telefoninumber"]);
-    lisaRida(kaart, "Struktuuriüksus", inimene["Struktuuriüksus"]);
-    lisaRida(kaart, "Allüksus", inimene["Allüksus"]);
-
     let email = inimene["E-posti aadress"];
 
     if (email && email !== "-") {
@@ -131,6 +122,15 @@ function kuvaInimene(inimene, tulemused) {
         p.appendChild(link);
         kaart.appendChild(p);
     }
+
+    lisaRida(kaart, "Telefon", inimene["Telefoninumber"]);
+    lisaRida(kaart, "Ametikoht", inimene["Ametikoht"]);
+    lisaRida(kaart, "Kraad", inimene["Kraad"]);
+    lisaRida(kaart, "Aadress", inimene["Aadress"]);
+    lisaRida(kaart, "Ruum", inimene["Ruum"]);
+    lisaRida(kaart, "Struktuuriüksus", inimene["Struktuuriüksus"]);
+    lisaRida(kaart, "Allüksus", inimene["Allüksus"]);
+
 
     tulemused.appendChild(kaart);
     tulemused.appendChild(document.createElement("hr"))
