@@ -24,7 +24,6 @@
         </div>
     </header>
 
-
     <main>
         <section class="container">
             <h1>Leia õppejõu kontaktandmed</h1>
@@ -33,7 +32,7 @@
                 Otsi õppejõudu nime, õppeaine või märksõnade järgi.
             </p>
 
-            <form action="/search" method="GET">
+            <form action="results.html" method="GET">
 
                 <div class="search-bar">
                     <svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true">
@@ -47,29 +46,24 @@
                         aria-label="Otsi õppejõudu"
                     >
                 </div>
-                
-                <div>
-                    <p>
-                        <select name="faculty">
-                            <option value="">Kõik teaduskonnad</option>
-                            <option value="IT">IT</option>
-                            <option value="Majandus">Majandus</option>
-                            <option value="Humanitaarteadused">Humanitaarteadused</option>
-                            <option value="Tehnika">Tehnika</option>
-                        </select>
-                    </p>
-                </div>
+
+                <p>
+                    <select name="faculty" id="faculty">
+                        <option value="">Kõik struktuuriüksused</option>
+                    </select>
+                </p>
 
                 <button type="submit">Otsi</button>
 
             </form>
         </section>
-
     </main>
 
     <footer>
         <p>&copy; 2026 Kahas. Kõik õigused kaitstud.</p>
     </footer>
+
+    <script src="script.js"></script>
 
 </body>
 </html>

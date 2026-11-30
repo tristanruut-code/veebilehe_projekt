@@ -9,17 +9,18 @@
 </head>
 
 <body>
+
     <header>
         <div class="container header-inner">
-        <a class="logo" href="index.html">KAHAS</a>
-        <nav>
-            <a href="index.html">Otsing</a>
-            <a href="index2.html">Andmebaas</a>
-            <a href="about_page.html">Meist</a>
-            
-        </nav>
+            <a class="logo" href="index.html">KAHAS</a>
+            <nav>
+                <a href="index.html">Otsing</a>
+                <a href="index2.html">Andmebaas</a>
+                <a href="about_page.html">Meist</a>
+            </nav>
         </div>
     </header>
+
     <header>
         <div class="container header-inner">
             <h1>Otsingutulemused</h1>
@@ -27,67 +28,24 @@
     </header>
 
     <main>
+        <div class="container">
 
-        
-        <div class = "container">
-            <p>
-                Otsing: {{ query if query else "Kõik õppejõud" }}
-            </p>
+            <p id="search-info"></p>
 
-            {% if teachers %}
-
-                <p>Leiti {{ teachers|length }} õppejõudu.</p>
-
-                {% for teacher in teachers %}
-
-                    <div>
-
-                        <h3>{{ teacher.nimi }}</h3>
-
-                        <p>
-                            <strong>E-mail:</strong>
-                            <a href="mailto:{{ teacher.email }}">
-                                {{ teacher.email }}
-                            </a>
-                        </p>
-
-                        <p>
-                            <strong>Teaduskond:</strong>
-                            {{ teacher.teaduskond }}
-                        </p>
-
-                        <p>
-                            <strong>Õppeaine:</strong>
-                            {{ teacher.aine }}
-                        </p>
-
-                        <p>
-                            <strong>Märksõnad:</strong>
-                            {{ teacher.marksonad }}
-                        </p>
-
-                        <hr>
-
-                    </div>
-
-                {% endfor %}
-
-            {% else %}
-
-                <p>Sobivaid õppejõude ei leitud.</p>
-
-            {% endif %}
+            <div id="results"></div>
 
             <p>
-                <a href="/">Tagasi otsingusse</a>
+                <a href="index.html">Tagasi otsingusse</a>
             </p>
+
         </div>
-
     </main>
 
     <footer>
         <p>Õppejõudude kontaktide otsingusüsteem</p>
     </footer>
+
+    <script src="script.js"></script>
 
 </body>
 </html>
