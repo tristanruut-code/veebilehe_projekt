@@ -104,6 +104,7 @@ function lisaStruktuuriuhikud(oppejoud) {
 // uhe inimese andmed
 function kuvaInimene(inimene, tulemused) {
     let kaart = document.createElement("div");
+    kaart.className = "card result-card";
 
     let nimi = document.createElement("h2");
     nimi.textContent = inimene["Nimi"];
@@ -132,7 +133,8 @@ function kuvaInimene(inimene, tulemused) {
     }
 
     tulemused.appendChild(kaart);
-    tulemused.appendChild(document.createElement("hr"));
+    tulemused.appendChild(document.createElement("hr"))
+    tulemused.appendChild(document.createElement("br"));
 }
 
 
