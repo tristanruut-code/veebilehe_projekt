@@ -68,7 +68,7 @@ async function laeAndmed() {
     }
 
     let baitid = await vastus.arrayBuffer();
-    let tekst = new TextDecoder("windows-1252").decode(baitid);
+    let tekst = new TextDecoder("utf-8").decode(baitid);
 
     return loeCSV(tekst);
 }
