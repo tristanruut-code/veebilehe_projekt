@@ -1,3 +1,5 @@
+// Selle JavaScripti faili autor on Karel Mändar
+
 // faili asukoht
 const CSV_FILE = "Andmebaas.csv";
 
