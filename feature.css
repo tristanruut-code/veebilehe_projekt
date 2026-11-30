@@ -13,7 +13,6 @@
   --box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
 }
 
-
 *,
 *::before,
 *::after {
@@ -82,8 +81,6 @@ img {
   height: auto;
 }
 
-
-
 .container {
   max-width: 1100px;
   margin-inline: auto;
@@ -126,8 +123,6 @@ header {
   padding-block: 1.5rem;
 }
 
-/* logo on vasakul ja nav paremal */
-
 .header-inner {
   display: flex;
   justify-content: space-between; 
@@ -145,7 +140,6 @@ nav {
   align-items: center;
   gap: 2rem;
 }
-
 
 main {
   padding-block: 2rem;
@@ -223,6 +217,7 @@ main {
 .keskel select {
   width: 100%;
 }
+
 section {
   margin-bottom: 2rem;
 }
@@ -239,12 +234,10 @@ footer {
 
 }
 
-
 footer p {
   color: inherit;
   margin: 0;
 }
-
 
 .card {
   background-color: var(--light-color);
@@ -282,8 +275,6 @@ footer p {
   max-width: 38%;
   height: auto;
 }
-
-
 
 .pidev {
   position:sticky;
@@ -396,8 +387,6 @@ select[name="faculty"] {
   font-weight: 700;
   color: var(--primary-color);
 }
-
-
 
 table {
   width: 100%;
